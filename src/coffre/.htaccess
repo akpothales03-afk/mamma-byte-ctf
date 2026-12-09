@@ -1,0 +1,2 @@
+# Bloque le téléchargement direct ; seule la LFI (include PHP) peut le lire
+Require all denied

@@ -1,0 +1,3 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+machine5	FALSE	/	FALSE	0	PHPSESSID	3o6odn2nsbgltcav9to200b7pd

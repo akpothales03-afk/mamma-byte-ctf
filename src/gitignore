@@ -1,0 +1,16 @@
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# PDF/exports générés
+*.pdf
+
+# journaux / fichiers temporaires
+*.log
+_to_delete/
+
+# à NE PAS versionner si tu veux garder des secrets hors du dépôt
+# (décommente si besoin)
+# src/data/mamma.db

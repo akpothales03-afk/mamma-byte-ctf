@@ -1,0 +1,4 @@
+# Mamma Byte - robots.txt
+# Luigi : "surtout, que Google n'indexe PAS mes notes internes !"
+User-agent: *
+Disallow: /indices-du-chef/
